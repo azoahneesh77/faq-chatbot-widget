@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FAQ chatbot widget demo</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<main><h1>Nour Bakery</h1><p>Demo page. Use the chat bubble at the bottom right.</p></main>
+<button id="open" aria-label="Open chat">Chat</button>
+<section id="chat" hidden>
+<div class="bar">Nour Bakery assistant <button id="close" aria-label="Close">&times;</button></div>
+<div id="log" aria-live="polite"></div>
+<form id="form"><input id="q" placeholder="Ask about hours, delivery, prices" autocomplete="off"><button>Send</button></form>
+</section>
+<script src="bot.js"></script></body></html>
